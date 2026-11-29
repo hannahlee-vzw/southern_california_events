@@ -1098,15 +1098,6 @@
     "link": "https://www.dignityhealthsportspark.com/events/detail/la-galaxy-vs-austin-fc-1"
   },
   {
-    "key": "rose bowl stadium|11/28/2026|usc vs ucla",
-    "venue": "Rose Bowl Stadium",
-    "day": "Saturday",
-    "date": "11/28/2026",
-    "time": "12:30 PM",
-    "name": "USC VS UCLA",
-    "link": "https://www.rosebowlstadium.com/events/details/631/usc-vs-ucla"
-  },
-  {
     "key": "rose bowl stadium|12/03/2026|rose bowl quarterbacks club",
     "venue": "Rose Bowl Stadium",
     "day": "Thursday",
@@ -1269,15 +1260,6 @@
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
   },
   {
-    "key": "crypto.com arena|11/28/2026|anaheim ducks vs los angeles kings",
-    "venue": "Crypto.com Arena",
-    "day": "Saturday",
-    "date": "11/28/2026",
-    "time": "6:00 PM",
-    "name": "Anaheim Ducks vs Los Angeles Kings",
-    "link": "https://www.cryptoarena.com/events/detail/kingsducks112826"
-  },
-  {
     "key": "crypto.com arena|12/01/2026|vegas golden knights vs los angeles kings",
     "venue": "Crypto.com Arena",
     "day": "Tuesday",
@@ -1312,6 +1294,15 @@
     "time": "6:30 PM",
     "name": "San Jose Sharks vs Los Angeles Kings",
     "link": "https://www.cryptoarena.com/events/detail/kingssharks120926"
+  },
+  {
+    "key": "crypto.com arena|12/10/2026|utah jazz vs los angeles lakers",
+    "venue": "Crypto.com Arena",
+    "day": "Thursday",
+    "date": "12/10/2026",
+    "time": "7:00 PM",
+    "name": "Utah Jazz vs Los Angeles Lakers",
+    "link": "https://www.cryptoarena.com/events/detail/lakersjazz121026"
   },
   {
     "key": "crypto.com arena|12/11/2026|brent faiyaz live – i spent the night with brent faiyaz",
@@ -1989,15 +1980,6 @@
     "link": "https://www.cryptoarena.com/events/detail/ncaawestregional2027"
   },
   {
-    "key": "l.a. memorial coliseum|11/28/2026|bassrush presents ray volpe – ages 18+ with valid id",
-    "venue": "L.A. Memorial Coliseum",
-    "day": "Saturday",
-    "date": "11/28/2026",
-    "time": "TBA",
-    "name": "Bassrush Presents Ray Volpe – Ages 18+ with Valid ID",
-    "link": "https://www.thetorch.la/torch-event/bassrush-presents-ray-volpe-2026/"
-  },
-  {
     "key": "l.a. memorial coliseum|12/11/2026|john summit – ctrl escape tour (date added)",
     "venue": "L.A. Memorial Coliseum",
     "day": "Friday",
@@ -2034,10 +2016,10 @@
     "link": "https://www.lacoliseum.com/events/usc-commencement-2027/"
   },
   {
-    "key": "la convention center|11/28/2026|la auto show 2026",
+    "key": "la convention center|11/29/2026|la auto show 2026",
     "venue": "LA Convention Center",
-    "day": "Saturday",
-    "date": "11/28/2026",
+    "day": "Sunday",
+    "date": "11/29/2026",
     "time": "TBA",
     "name": "LA Auto Show 2026",
     "link": "https://www.laconventioncenter.com/events/detail/la-auto-show-2026"
@@ -2799,15 +2781,6 @@
     "link": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2"
   },
   {
-    "key": "long beach convention center|11/28/2026|forever tour",
-    "venue": "Long Beach Convention Center",
-    "day": "Saturday",
-    "date": "11/28/2026",
-    "time": "TBA",
-    "name": "Forever Tour",
-    "link": "https://www.lbentertainmentcenter.com/events/forever-tour/"
-  },
-  {
     "key": "long beach convention center|12/03/2026|fetch long beach veterinary conference 2026",
     "venue": "Long Beach Convention Center",
     "day": "Thursday",
@@ -3013,5 +2986,14 @@
     "time": "TBA",
     "name": "Mojo Brookzz: Outta Pocket Tour",
     "link": "https://www.lbentertainmentcenter.com/events/mojo-brookzz/"
+  },
+  {
+    "key": "long beach convention center|03/13/2027|elvis rocks vegas",
+    "venue": "Long Beach Convention Center",
+    "day": "Saturday",
+    "date": "03/13/2027",
+    "time": "TBA",
+    "name": "Elvis Rocks Vegas",
+    "link": "https://www.lbentertainmentcenter.com/events/elvis-rocks-vegas/"
   }
 ]

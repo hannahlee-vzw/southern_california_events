@@ -9348,5 +9348,55 @@
     "name": "Insomniac presents DEVAULT",
     "link": "https://www.ticketmaster.com/insomniac-presents-devault-hollywood-california-11-27-2026/event/090064CD1DD77F50",
     "archived_on": "2026-11-28"
+  },
+  {
+    "key": "rose bowl stadium|11/28/2026|usc vs ucla",
+    "venue": "Rose Bowl Stadium",
+    "day": "Saturday",
+    "date": "11/28/2026",
+    "time": "12:30 PM",
+    "name": "USC VS UCLA",
+    "link": "https://www.rosebowlstadium.com/events/details/631/usc-vs-ucla",
+    "archived_on": "2026-11-29"
+  },
+  {
+    "key": "crypto.com arena|11/28/2026|anaheim ducks vs los angeles kings",
+    "venue": "Crypto.com Arena",
+    "day": "Saturday",
+    "date": "11/28/2026",
+    "time": "6:00 PM",
+    "name": "Anaheim Ducks vs Los Angeles Kings",
+    "link": "https://www.cryptoarena.com/events/detail/kingsducks112826",
+    "archived_on": "2026-11-29"
+  },
+  {
+    "key": "l.a. memorial coliseum|11/28/2026|bassrush presents ray volpe – ages 18+ with valid id",
+    "venue": "L.A. Memorial Coliseum",
+    "day": "Saturday",
+    "date": "11/28/2026",
+    "time": "TBA",
+    "name": "Bassrush Presents Ray Volpe – Ages 18+ with Valid ID",
+    "link": "https://www.thetorch.la/torch-event/bassrush-presents-ray-volpe-2026/",
+    "archived_on": "2026-11-29"
+  },
+  {
+    "key": "la convention center|11/28/2026|la auto show 2026",
+    "venue": "LA Convention Center",
+    "day": "Saturday",
+    "date": "11/28/2026",
+    "time": "TBA",
+    "name": "LA Auto Show 2026",
+    "link": "https://www.laconventioncenter.com/events/detail/la-auto-show-2026",
+    "archived_on": "2026-11-29"
+  },
+  {
+    "key": "long beach convention center|11/28/2026|forever tour",
+    "venue": "Long Beach Convention Center",
+    "day": "Saturday",
+    "date": "11/28/2026",
+    "time": "TBA",
+    "name": "Forever Tour",
+    "link": "https://www.lbentertainmentcenter.com/events/forever-tour/",
+    "archived_on": "2026-11-29"
   }
 ]
