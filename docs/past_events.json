@@ -9398,5 +9398,35 @@
     "name": "Forever Tour",
     "link": "https://www.lbentertainmentcenter.com/events/forever-tour/",
     "archived_on": "2026-11-29"
+  },
+  {
+    "key": "sofi stadium|11/29/2026|chargers vs. patriots – week 12",
+    "venue": "SoFi Stadium",
+    "day": "Sunday",
+    "date": "11/29/2026",
+    "time": "1:05 PM",
+    "name": "Chargers vs. Patriots – Week 12",
+    "link": "https://www.sofistadium.com/events/detail/chargers-patriots-2026",
+    "archived_on": "2026-12-01"
+  },
+  {
+    "key": "kia forum|11/30/2026|ahf world aids day benefit concert",
+    "venue": "Kia Forum",
+    "day": "Monday",
+    "date": "11/30/2026",
+    "time": "7:00 PM",
+    "name": "AHF World AIDS Day Benefit Concert",
+    "link": "https://thekiaforum.com/event/ahf-world-aids-day-concert/",
+    "archived_on": "2026-12-01"
+  },
+  {
+    "key": "la convention center|11/29/2026|la auto show 2026",
+    "venue": "LA Convention Center",
+    "day": "Sunday",
+    "date": "11/29/2026",
+    "time": "TBA",
+    "name": "LA Auto Show 2026",
+    "link": "https://www.laconventioncenter.com/events/detail/la-auto-show-2026",
+    "archived_on": "2026-12-01"
   }
 ]
