@@ -864,6 +864,15 @@
     "link": "https://thekiaforum.com/event/6th-annual-nfl-honors-hosted-by-jamie-foxx/"
   },
   {
+    "key": "kia forum|02/26/2027|ricardo arjona – lo que el seco no dijo parte ii",
+    "venue": "Kia Forum",
+    "day": "Friday",
+    "date": "02/26/2027",
+    "time": "7:00 PM",
+    "name": "RICARDO ARJONA – Lo Que El Seco No Dijo Parte II",
+    "link": "https://thekiaforum.com/event/ricardo-arjona/"
+  },
+  {
     "key": "kia forum|03/05/2027|2hollis – the pirouette tour",
     "venue": "Kia Forum",
     "day": "Friday",
@@ -1026,15 +1035,6 @@
     "link": "https://thekiaforum.com/event/fontaines-d-c/"
   },
   {
-    "key": "kia forum|11/30/2027|ahf world aids day benefit concert",
-    "venue": "Kia Forum",
-    "day": "Tuesday",
-    "date": "11/30/2027",
-    "time": "7:00 PM",
-    "name": "AHF World AIDS Day Benefit Concert",
-    "link": "https://thekiaforum.com/event/ahf-world-aids-day-concert/"
-  },
-  {
     "key": "dignity health sports park|01/12/2027|uswnt vs panama",
     "venue": "Dignity Health Sports Park",
     "day": "Tuesday",
@@ -1105,15 +1105,6 @@
     "time": "TBA",
     "name": "LA Galaxy vs Austin FC",
     "link": "https://www.dignityhealthsportspark.com/events/detail/la-galaxy-vs-austin-fc-1"
-  },
-  {
-    "key": "rose bowl stadium|12/03/2026|rose bowl quarterbacks club",
-    "venue": "Rose Bowl Stadium",
-    "day": "Thursday",
-    "date": "12/03/2026",
-    "time": "12:00 PM",
-    "name": "Rose Bowl Quarterbacks Club",
-    "link": "https://www.rosebowlstadium.com/events/details/680/rose-bowl-quarterbacks-club"
   },
   {
     "key": "rose bowl stadium|12/13/2026|rose bowl flea market",
@@ -1276,15 +1267,6 @@
     "time": "TBD",
     "name": "System Of A Down: Live At The Rose Bowl",
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
-  },
-  {
-    "key": "crypto.com arena|12/01/2026|vegas golden knights vs los angeles kings",
-    "venue": "Crypto.com Arena",
-    "day": "Tuesday",
-    "date": "12/01/2026",
-    "time": "7:00 PM",
-    "name": "Vegas Golden Knights vs Los Angeles Kings",
-    "link": "https://www.cryptoarena.com/events/detail/kingsknights120126"
   },
   {
     "key": "crypto.com arena|12/03/2026|minnesota wild vs los angeles kings",
@@ -2412,15 +2394,6 @@
     "link": "https://www.hollywoodbowl.com/events/performances/4909/2027-08-25/the-legend-of-zelda"
   },
   {
-    "key": "hollywood palladium|12/01/2026|the basement series - vinyl room @ the palladium",
-    "venue": "Hollywood Palladium",
-    "day": "Tuesday",
-    "date": "12/01/2026",
-    "time": "8:00 PM",
-    "name": "The Basement Series - Vinyl Room @ the Palladium",
-    "link": "https://www.ticketmaster.com/the-basement-series-vinyl-room-the-hollywood-california-12-01-2026/event/0900656A8F1C6F55"
-  },
-  {
     "key": "hollywood palladium|12/04/2026|fetty wap: nostalgia tour",
     "venue": "Hollywood Palladium",
     "day": "Friday",
@@ -2709,6 +2682,15 @@
     "link": "https://www.ticketmaster.com/poison-the-well-alexisonfire-hollywood-california-04-02-2027/event/0900655BD03AEB96"
   },
   {
+    "key": "hollywood palladium|04/03/2027|dayseeker: the creature in the black night tour",
+    "venue": "Hollywood Palladium",
+    "day": "Saturday",
+    "date": "04/03/2027",
+    "time": "6:00 PM",
+    "name": "Dayseeker: The Creature In The Black Night Tour",
+    "link": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-hollywood-california-04-03-2027/event/09006575C3028ADE"
+  },
+  {
     "key": "hollywood palladium|04/04/2027|nothing but thieves: the stray dogs world tour",
     "venue": "Hollywood Palladium",
     "day": "Sunday",
@@ -2752,6 +2734,24 @@
     "time": "8:00 PM",
     "name": "2 DAY PASS - Lil Texas (4/9 & 4/10)",
     "link": "https://www.ticketmaster.com/2-day-pass-lil-texas-49-hollywood-california-04-10-2027/event/09006571EDD9DC53"
+  },
+  {
+    "key": "hollywood palladium|04/15/2027|power trip",
+    "venue": "Hollywood Palladium",
+    "day": "Thursday",
+    "date": "04/15/2027",
+    "time": "5:30 PM",
+    "name": "Power Trip",
+    "link": "https://www.ticketmaster.com/power-trip-hollywood-california-04-15-2027/event/09006570C0D289CC"
+  },
+  {
+    "key": "hollywood palladium|04/21/2027|president: live across north america 2027",
+    "venue": "Hollywood Palladium",
+    "day": "Wednesday",
+    "date": "04/21/2027",
+    "time": "5:30 PM",
+    "name": "PRESIDENT: LIVE ACROSS NORTH AMERICA 2027",
+    "link": "https://www.ticketmaster.com/president-live-across-north-america-2027-hollywood-california-04-21-2027/event/09006566FD56E104"
   },
   {
     "key": "hollywood palladium|04/23/2027|lsdream: bee here now tour",

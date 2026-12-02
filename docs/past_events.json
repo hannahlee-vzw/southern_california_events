@@ -9428,5 +9428,25 @@
     "name": "LA Auto Show 2026",
     "link": "https://www.laconventioncenter.com/events/detail/la-auto-show-2026",
     "archived_on": "2026-12-01"
+  },
+  {
+    "key": "crypto.com arena|12/01/2026|vegas golden knights vs los angeles kings",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "12/01/2026",
+    "time": "7:00 PM",
+    "name": "Vegas Golden Knights vs Los Angeles Kings",
+    "link": "https://www.cryptoarena.com/events/detail/kingsknights120126",
+    "archived_on": "2026-12-02"
+  },
+  {
+    "key": "hollywood palladium|12/01/2026|the basement series - vinyl room @ the palladium",
+    "venue": "Hollywood Palladium",
+    "day": "Tuesday",
+    "date": "12/01/2026",
+    "time": "8:00 PM",
+    "name": "The Basement Series - Vinyl Room @ the Palladium",
+    "link": "https://www.ticketmaster.com/the-basement-series-vinyl-room-the-hollywood-california-12-01-2026/event/0900656A8F1C6F55",
+    "archived_on": "2026-12-02"
   }
 ]
