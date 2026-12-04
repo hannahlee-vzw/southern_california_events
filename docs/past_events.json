@@ -9458,5 +9458,35 @@
     "name": "Minnesota Timberwolves vs LA Clippers",
     "link": "https://intuitdome.com/events/event-schedule/4277?type=games&utm_source=IDwebsite&utm_medium=eventdetail&utm_campaign=SGT_2627&utm_content=SGT2627_EST_261202",
     "archived_on": "2026-12-03"
+  },
+  {
+    "key": "sofi stadium|12/03/2026|rams vs. chiefs – week 13",
+    "venue": "SoFi Stadium",
+    "day": "Thursday",
+    "date": "12/03/2026",
+    "time": "5:15 PM",
+    "name": "Rams vs. Chiefs – Week 13",
+    "link": "https://www.sofistadium.com/events/detail/rams-chiefs-2026",
+    "archived_on": "2026-12-04"
+  },
+  {
+    "key": "crypto.com arena|12/03/2026|minnesota wild vs los angeles kings",
+    "venue": "Crypto.com Arena",
+    "day": "Thursday",
+    "date": "12/03/2026",
+    "time": "7:00 PM",
+    "name": "Minnesota Wild vs Los Angeles Kings",
+    "link": "https://www.cryptoarena.com/events/detail/kingswild120326",
+    "archived_on": "2026-12-04"
+  },
+  {
+    "key": "long beach convention center|12/03/2026|fetch long beach veterinary conference 2026",
+    "venue": "Long Beach Convention Center",
+    "day": "Thursday",
+    "date": "12/03/2026",
+    "time": "TBA",
+    "name": "Fetch Long Beach Veterinary Conference 2026",
+    "link": "https://www.lbentertainmentcenter.com/events/fetch-2026/",
+    "archived_on": "2026-12-04"
   }
 ]

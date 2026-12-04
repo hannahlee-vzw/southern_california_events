@@ -1,14 +1,5 @@
 [
   {
-    "key": "sofi stadium|12/03/2026|rams vs. chiefs – week 13",
-    "venue": "SoFi Stadium",
-    "day": "Thursday",
-    "date": "12/03/2026",
-    "time": "5:15 PM",
-    "name": "Rams vs. Chiefs – Week 13",
-    "link": "https://www.sofistadium.com/events/detail/rams-chiefs-2026"
-  },
-  {
     "key": "sofi stadium|12/12/2026|la card show at sofi stadium – la card show, the world-famous collectible and culture event, is bringing its electric energy to the iconic sofi stadium for a 2-day event full of trading cards, collectibles, music, food, giveaways, meet and greets and more!",
     "venue": "SoFi Stadium",
     "day": "Saturday",
@@ -945,6 +936,15 @@
     "link": "https://thekiaforum.com/event/jo-koy/"
   },
   {
+    "key": "kia forum|04/25/2027|cazzu – adiós latinaje",
+    "venue": "Kia Forum",
+    "day": "Sunday",
+    "date": "04/25/2027",
+    "time": "7:00 PM",
+    "name": "CAZZU – Adiós Latinaje",
+    "link": "https://thekiaforum.com/event/cazzu/"
+  },
+  {
     "key": "kia forum|04/28/2027|cleo sol – gentlewoman tour",
     "venue": "Kia Forum",
     "day": "Wednesday",
@@ -1366,15 +1366,6 @@
     "time": "TBD",
     "name": "System Of A Down: Live At The Rose Bowl",
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
-  },
-  {
-    "key": "crypto.com arena|12/03/2026|minnesota wild vs los angeles kings",
-    "venue": "Crypto.com Arena",
-    "day": "Thursday",
-    "date": "12/03/2026",
-    "time": "7:00 PM",
-    "name": "Minnesota Wild vs Los Angeles Kings",
-    "link": "https://www.cryptoarena.com/events/detail/kingswild120326"
   },
   {
     "key": "crypto.com arena|12/05/2026|utah mammoth vs los angeles kings",
@@ -2286,6 +2277,15 @@
     "link": "https://www.laconventioncenter.com/events/detail/sbmt-world-congress-2027"
   },
   {
+    "key": "la convention center|03/24/2027|apartment owners association of california million dollar trade show",
+    "venue": "LA Convention Center",
+    "day": "Wednesday",
+    "date": "03/24/2027",
+    "time": "TBA",
+    "name": "Apartment Owners Association of California Million Dollar Trade Show",
+    "link": "https://www.laconventioncenter.com/events/detail/apartment-owners-association-of-california-2027"
+  },
+  {
     "key": "la convention center|04/01/2027|star wars celebration 2027",
     "venue": "LA Convention Center",
     "day": "Thursday",
@@ -2889,15 +2889,6 @@
     "link": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2"
   },
   {
-    "key": "long beach convention center|12/03/2026|fetch long beach veterinary conference 2026",
-    "venue": "Long Beach Convention Center",
-    "day": "Thursday",
-    "date": "12/03/2026",
-    "time": "TBA",
-    "name": "Fetch Long Beach Veterinary Conference 2026",
-    "link": "https://www.lbentertainmentcenter.com/events/fetch-2026/"
-  },
-  {
     "key": "long beach convention center|12/05/2026|dwight yoakam",
     "venue": "Long Beach Convention Center",
     "day": "Saturday",
@@ -3042,6 +3033,15 @@
     "link": "https://www.lbentertainmentcenter.com/events/legends-of-laughter-2/"
   },
   {
+    "key": "long beach convention center|02/13/2027|lost in emotion",
+    "venue": "Long Beach Convention Center",
+    "day": "Saturday",
+    "date": "02/13/2027",
+    "time": "TBA",
+    "name": "Lost in Emotion",
+    "link": "https://www.lbentertainmentcenter.com/events/lost-in-emotion/"
+  },
+  {
     "key": "long beach convention center|02/17/2027|tenderly: the rosemary clooney musical",
     "venue": "Long Beach Convention Center",
     "day": "Wednesday",
@@ -3096,12 +3096,12 @@
     "link": "https://www.lbentertainmentcenter.com/events/mojo-brookzz/"
   },
   {
-    "key": "long beach convention center|03/13/2027|elvis rocks vegas",
+    "key": "long beach convention center|12/03/2027|fetch long beach veterinary conference 2026",
     "venue": "Long Beach Convention Center",
-    "day": "Saturday",
-    "date": "03/13/2027",
+    "day": "Friday",
+    "date": "12/03/2027",
     "time": "TBA",
-    "name": "Elvis Rocks Vegas",
-    "link": "https://www.lbentertainmentcenter.com/events/elvis-rocks-vegas/"
+    "name": "Fetch Long Beach Veterinary Conference 2026",
+    "link": "https://www.lbentertainmentcenter.com/events/fetch-2026/"
   }
 ]
