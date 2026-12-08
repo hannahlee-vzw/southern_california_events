@@ -9578,5 +9578,25 @@
     "name": "Dwight Yoakam",
     "link": "https://www.lbentertainmentcenter.com/events/dwight-yoakam/",
     "archived_on": "2026-12-06"
+  },
+  {
+    "key": "kia forum|12/06/2026|don toliver – nitrous engineered live",
+    "venue": "Kia Forum",
+    "day": "Sunday",
+    "date": "12/06/2026",
+    "time": "7:00 PM",
+    "name": "DON TOLIVER – NITROUS Engineered Live",
+    "link": "https://thekiaforum.com/event/don-toliver/",
+    "archived_on": "2026-12-08"
+  },
+  {
+    "key": "long beach convention center|12/07/2026|12th annual christmas tree lighting 2026",
+    "venue": "Long Beach Convention Center",
+    "day": "Monday",
+    "date": "12/07/2026",
+    "time": "TBA",
+    "name": "12th annual Christmas Tree Lighting 2026",
+    "link": "https://www.lbentertainmentcenter.com/events/long-beach-christmas-tree-lighting-2026/",
+    "archived_on": "2026-12-08"
   }
 ]

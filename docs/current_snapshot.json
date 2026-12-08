@@ -738,15 +738,6 @@
     "link": "https://www.intuitdome.com/events/event-schedule"
   },
   {
-    "key": "kia forum|12/06/2026|don toliver – nitrous engineered live",
-    "venue": "Kia Forum",
-    "day": "Sunday",
-    "date": "12/06/2026",
-    "time": "7:00 PM",
-    "name": "DON TOLIVER – NITROUS Engineered Live",
-    "link": "https://thekiaforum.com/event/don-toliver/"
-  },
-  {
     "key": "kia forum|12/12/2026|kroq almost acoustic christmas",
     "venue": "Kia Forum",
     "day": "Saturday",
@@ -943,6 +934,15 @@
     "time": "7:00 PM",
     "name": "PANCHIKO",
     "link": "https://thekiaforum.com/event/panchiko/"
+  },
+  {
+    "key": "kia forum|05/15/2027|snoh aalegra – with love, two evenings with snoh aalegra",
+    "venue": "Kia Forum",
+    "day": "Saturday",
+    "date": "05/15/2027",
+    "time": "7:00 PM",
+    "name": "SNOH AALEGRA – With Love, Two Evenings with Snoh Aalegra",
+    "link": "https://thekiaforum.com/event/snoh-aalegra/"
   },
   {
     "key": "kia forum|05/19/2027|megadeth – outbreak: vaccination of the nations",
@@ -2610,6 +2610,33 @@
     "link": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-hollywood-california-02-09-2027/event/090064CAF59921C5"
   },
   {
+    "key": "hollywood palladium|02/19/2027|sullivan king - anthems of the afterlife tour",
+    "venue": "Hollywood Palladium",
+    "day": "Friday",
+    "date": "02/19/2027",
+    "time": "8:00 PM",
+    "name": "Sullivan King - Anthems of the Afterlife Tour",
+    "link": "https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70"
+  },
+  {
+    "key": "hollywood palladium|02/20/2027|2 day pass - sullivan king",
+    "venue": "Hollywood Palladium",
+    "day": "Saturday",
+    "date": "02/20/2027",
+    "time": "8:00 PM",
+    "name": "2 DAY PASS - Sullivan King",
+    "link": "https://www.ticketmaster.com/2-day-pass-sullivan-king-hollywood-california-02-20-2027/event/09006583D202EBD4"
+  },
+  {
+    "key": "hollywood palladium|02/20/2027|sullivan king - anthems of the afterlife tour",
+    "venue": "Hollywood Palladium",
+    "day": "Saturday",
+    "date": "02/20/2027",
+    "time": "8:00 PM",
+    "name": "Sullivan King - Anthems of the Afterlife Tour",
+    "link": "https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-20-2027/event/09006583D1F9EBB2"
+  },
+  {
     "key": "hollywood palladium|02/26/2027|level up at hollywood palladium",
     "venue": "Hollywood Palladium",
     "day": "Friday",
@@ -2817,15 +2844,6 @@
     "link": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2"
   },
   {
-    "key": "long beach convention center|12/07/2026|12th annual christmas tree lighting 2026",
-    "venue": "Long Beach Convention Center",
-    "day": "Monday",
-    "date": "12/07/2026",
-    "time": "TBA",
-    "name": "12th annual Christmas Tree Lighting 2026",
-    "link": "https://www.lbentertainmentcenter.com/events/long-beach-christmas-tree-lighting-2026/"
-  },
-  {
     "key": "long beach convention center|12/12/2026|storm large: holiday ordeal",
     "venue": "Long Beach Convention Center",
     "day": "Saturday",
@@ -3031,5 +3049,14 @@
     "time": "TBA",
     "name": "Hot Wheels Stunt Show",
     "link": "https://www.lbentertainmentcenter.com/events/hw-stunt-show/"
+  },
+  {
+    "key": "long beach convention center|04/16/2027|acura grand prix of long beach 2027",
+    "venue": "Long Beach Convention Center",
+    "day": "Friday",
+    "date": "04/16/2027",
+    "time": "TBA",
+    "name": "Acura Grand Prix of Long Beach 2027",
+    "link": "https://www.lbentertainmentcenter.com/events/long-beach-grand-prix-2027/"
   }
 ]
