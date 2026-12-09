@@ -135,6 +135,15 @@
     "link": "https://www.sofistadium.com/events/detail/u2-october-2-2027"
   },
   {
+    "key": "sofi stadium|10/05/2027|u2 – the greatest show on earth world tour",
+    "venue": "SoFi Stadium",
+    "day": "Tuesday",
+    "date": "10/05/2027",
+    "time": "7:00 PM",
+    "name": "U2 – The Greatest Show On Earth World Tour",
+    "link": "https://www.sofistadium.com/events/detail/u2-october-5-2027"
+  },
+  {
     "key": "intuit dome|12/10/2026|houston rockets vs la clippers",
     "venue": "Intuit Dome",
     "day": "Thursday",
@@ -2673,6 +2682,15 @@
     "link": "https://www.ticketmaster.com/haywire-hollywood-california-03-11-2027/event/0900654ED64ED90C"
   },
   {
+    "key": "hollywood palladium|03/12/2027|sabai x hoang",
+    "venue": "Hollywood Palladium",
+    "day": "Friday",
+    "date": "03/12/2027",
+    "time": "8:00 PM",
+    "name": "SABAI x HOANG",
+    "link": "https://www.ticketmaster.com/sabai-x-hoang-hollywood-california-03-12-2027/event/0900657ED9DA9B7A"
+  },
+  {
     "key": "hollywood palladium|03/13/2027|liquid stranger presents: electric helix",
     "venue": "Hollywood Palladium",
     "day": "Saturday",
@@ -2689,6 +2707,15 @@
     "time": "7:00 PM",
     "name": "CHVRCHES: LIVE 2027",
     "link": "https://www.ticketmaster.com/chvrches-live-2027-hollywood-california-03-14-2027/event/09006550F3696476"
+  },
+  {
+    "key": "hollywood palladium|03/17/2027|starset - t h e [r e v e l a t 1 0 n s] t 0 u r",
+    "venue": "Hollywood Palladium",
+    "day": "Wednesday",
+    "date": "03/17/2027",
+    "time": "5:15 PM",
+    "name": "STARSET - t h e [r e v e l a t 1 0 n s] t 0 u r",
+    "link": "https://www.ticketmaster.com/starset-t-h-e-r-e-hollywood-california-03-17-2027/event/09006587765F2128"
   },
   {
     "key": "hollywood palladium|03/18/2027|chiodos: all the world's a stage",
@@ -2842,6 +2869,15 @@
     "time": "7:00 PM",
     "name": "Two Door Cinema Club - Tourist History 15th Anniversary Tour",
     "link": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2"
+  },
+  {
+    "key": "hollywood palladium|05/27/2027|carpenter brut - the end complete tour + drab majesty & sacred skin",
+    "venue": "Hollywood Palladium",
+    "day": "Thursday",
+    "date": "05/27/2027",
+    "time": "6:00 PM",
+    "name": "Carpenter Brut - The End Complete Tour + Drab Majesty & Sacred Skin",
+    "link": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-hollywood-california-05-27-2027/event/0900657EE6EEAD6C"
   },
   {
     "key": "long beach convention center|12/12/2026|storm large: holiday ordeal",
