@@ -9598,5 +9598,25 @@
     "name": "12th annual Christmas Tree Lighting 2026",
     "link": "https://www.lbentertainmentcenter.com/events/long-beach-christmas-tree-lighting-2026/",
     "archived_on": "2026-12-08"
+  },
+  {
+    "key": "crypto.com arena|12/09/2026|san jose sharks vs los angeles kings",
+    "venue": "Crypto.com Arena",
+    "day": "Wednesday",
+    "date": "12/09/2026",
+    "time": "6:30 PM",
+    "name": "San Jose Sharks vs Los Angeles Kings",
+    "link": "https://www.cryptoarena.com/events/detail/kingssharks120926",
+    "archived_on": "2026-12-10"
+  },
+  {
+    "key": "hollywood palladium|12/09/2026|stoney 10th anniversary - live at the palladium",
+    "venue": "Hollywood Palladium",
+    "day": "Wednesday",
+    "date": "12/09/2026",
+    "time": "7:00 PM",
+    "name": "Stoney 10th Anniversary - Live at The Palladium",
+    "link": "https://www.ticketmaster.com/stoney-10th-anniversary-live-at-the-hollywood-california-12-09-2026/event/0900656BA1B1A1B6",
+    "archived_on": "2026-12-10"
   }
 ]

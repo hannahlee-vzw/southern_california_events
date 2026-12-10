@@ -1134,6 +1134,15 @@
     "link": "https://www.dignityhealthsportspark.com/events/detail/la-galaxy-vs-austin-fc-1"
   },
   {
+    "key": "dignity health sports park|08/05/2027|leagues cup: vancouver whitecaps fc vs club américa",
+    "venue": "Dignity Health Sports Park",
+    "day": "Thursday",
+    "date": "08/05/2027",
+    "time": "TBA",
+    "name": "Leagues Cup: Vancouver Whitecaps FC vs Club América",
+    "link": "https://www.dignityhealthsportspark.com/events/detail/leagues-cup-vancouver-whitecaps-fc-vs-club-america"
+  },
+  {
     "key": "rose bowl stadium|12/13/2026|rose bowl flea market",
     "venue": "Rose Bowl Stadium",
     "day": "Sunday",
@@ -1348,15 +1357,6 @@
     "time": "TBD",
     "name": "System Of A Down: Live At The Rose Bowl",
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
-  },
-  {
-    "key": "crypto.com arena|12/09/2026|san jose sharks vs los angeles kings",
-    "venue": "Crypto.com Arena",
-    "day": "Wednesday",
-    "date": "12/09/2026",
-    "time": "6:30 PM",
-    "name": "San Jose Sharks vs Los Angeles Kings",
-    "link": "https://www.cryptoarena.com/events/detail/kingssharks120926"
   },
   {
     "key": "crypto.com arena|12/10/2026|utah jazz vs los angeles lakers",
@@ -1669,7 +1669,7 @@
     "venue": "Crypto.com Arena",
     "day": "Wednesday",
     "date": "02/17/2027",
-    "time": "TBA",
+    "time": "7:00 PM",
     "name": "DC Flight vs Los Angeles Thunder",
     "link": "https://www.cryptoarena.com/events/detail/thunderflight27"
   },
@@ -1786,7 +1786,7 @@
     "venue": "Crypto.com Arena",
     "day": "Monday",
     "date": "03/08/2027",
-    "time": "TBA",
+    "time": "7:00 PM",
     "name": "Columbus Fury vs Los Angeles Thunder",
     "link": "https://www.cryptoarena.com/events/detail/thunderfury27"
   },
@@ -1818,6 +1818,15 @@
     "link": "https://www.cryptoarena.com/events/detail/kingsstars031327"
   },
   {
+    "key": "crypto.com arena|03/14/2027|norcal rumble vs los angeles thunder",
+    "venue": "Crypto.com Arena",
+    "day": "Sunday",
+    "date": "03/14/2027",
+    "time": "1:00 PM",
+    "name": "NorCal Rumble vs Los Angeles Thunder",
+    "link": "https://www.cryptoarena.com/events/detail/thunderrumble27"
+  },
+  {
     "key": "crypto.com arena|03/14/2027|golden state warriors vs los angeles lakers",
     "venue": "Crypto.com Arena",
     "day": "Sunday",
@@ -1825,15 +1834,6 @@
     "time": "7:00 PM",
     "name": "Golden State Warriors vs Los Angeles Lakers",
     "link": "https://www.cryptoarena.com/events/detail/lakerswarriors031427"
-  },
-  {
-    "key": "crypto.com arena|03/14/2027|norcal rumble vs los angeles thunder",
-    "venue": "Crypto.com Arena",
-    "day": "Sunday",
-    "date": "03/14/2027",
-    "time": "TBA",
-    "name": "NorCal Rumble vs Los Angeles Thunder",
-    "link": "https://www.cryptoarena.com/events/detail/thunderrumble27"
   },
   {
     "key": "crypto.com arena|03/16/2027|winnipeg jets vs los angeles kings",
@@ -1939,7 +1939,7 @@
     "venue": "Crypto.com Arena",
     "day": "Monday",
     "date": "04/05/2027",
-    "time": "TBA",
+    "time": "7:00 PM",
     "name": "Vegas Thrill vs Los Angeles Thunder",
     "link": "https://www.cryptoarena.com/events/detail/thunderthrill27"
   },
@@ -2565,6 +2565,15 @@
     "link": "https://www.ticketmaster.com/rommii-hollywood-california-01-21-2027/event/0900656B03F86875"
   },
   {
+    "key": "hollywood palladium|01/22/2027|2 day pass - alleycvt",
+    "venue": "Hollywood Palladium",
+    "day": "Friday",
+    "date": "01/22/2027",
+    "time": "12:00 AM",
+    "name": "2 DAY PASS - ALLEYCVT",
+    "link": "https://www.ticketmaster.com/2-day-pass-alleycvt-hollywood-california-01-22-2027/event/09006541B491DF63"
+  },
+  {
     "key": "hollywood palladium|01/22/2027|alleycvt",
     "venue": "Hollywood Palladium",
     "day": "Friday",
@@ -2572,15 +2581,6 @@
     "time": "8:00 PM",
     "name": "ALLEYCVT",
     "link": "https://www.ticketmaster.com/alleycvt-hollywood-california-01-22-2027/event/09006541B472DF1C"
-  },
-  {
-    "key": "hollywood palladium|01/23/2027|2 day pass - alleycvt",
-    "venue": "Hollywood Palladium",
-    "day": "Saturday",
-    "date": "01/23/2027",
-    "time": "8:00 PM",
-    "name": "2 DAY PASS - ALLEYCVT",
-    "link": "https://www.ticketmaster.com/2-day-pass-alleycvt-hollywood-california-01-23-2027/event/09006541B491DF63"
   },
   {
     "key": "hollywood palladium|01/23/2027|alleycvt",
@@ -2619,6 +2619,15 @@
     "link": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-hollywood-california-02-09-2027/event/090064CAF59921C5"
   },
   {
+    "key": "hollywood palladium|02/19/2027|2 day pass - sullivan king",
+    "venue": "Hollywood Palladium",
+    "day": "Friday",
+    "date": "02/19/2027",
+    "time": "12:00 AM",
+    "name": "2 DAY PASS - Sullivan King",
+    "link": "https://www.ticketmaster.com/2-day-pass-sullivan-king-hollywood-california-02-19-2027/event/09006583D202EBD4"
+  },
+  {
     "key": "hollywood palladium|02/19/2027|sullivan king - anthems of the afterlife tour",
     "venue": "Hollywood Palladium",
     "day": "Friday",
@@ -2628,15 +2637,6 @@
     "link": "https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-19-2027/event/09006583D1E3EB70"
   },
   {
-    "key": "hollywood palladium|02/20/2027|2 day pass - sullivan king",
-    "venue": "Hollywood Palladium",
-    "day": "Saturday",
-    "date": "02/20/2027",
-    "time": "8:00 PM",
-    "name": "2 DAY PASS - Sullivan King",
-    "link": "https://www.ticketmaster.com/2-day-pass-sullivan-king-hollywood-california-02-20-2027/event/09006583D202EBD4"
-  },
-  {
     "key": "hollywood palladium|02/20/2027|sullivan king - anthems of the afterlife tour",
     "venue": "Hollywood Palladium",
     "day": "Saturday",
@@ -2644,6 +2644,15 @@
     "time": "8:00 PM",
     "name": "Sullivan King - Anthems of the Afterlife Tour",
     "link": "https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-hollywood-california-02-20-2027/event/09006583D1F9EBB2"
+  },
+  {
+    "key": "hollywood palladium|02/26/2027|2 day pass - level up at hollywood palladium",
+    "venue": "Hollywood Palladium",
+    "day": "Friday",
+    "date": "02/26/2027",
+    "time": "12:00 AM",
+    "name": "2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM",
+    "link": "https://www.ticketmaster.com/2-day-pass-level-up-at-hollywood-california-02-26-2027/event/0900654400F31B9A"
   },
   {
     "key": "hollywood palladium|02/26/2027|level up at hollywood palladium",
@@ -2662,15 +2671,6 @@
     "time": "8:00 PM",
     "name": "LEVEL UP AT HOLLYWOOD PALLADIUM",
     "link": "https://www.ticketmaster.com/level-up-at-hollywood-palladium-hollywood-california-02-27-2027/event/0900653031A6AE16"
-  },
-  {
-    "key": "hollywood palladium|02/27/2027|2 day pass - level up at hollywood palladium",
-    "venue": "Hollywood Palladium",
-    "day": "Saturday",
-    "date": "02/27/2027",
-    "time": "8:00 PM",
-    "name": "2 DAY PASS - LEVEL UP AT HOLLYWOOD PALLADIUM",
-    "link": "https://www.ticketmaster.com/2-day-pass-level-up-at-hollywood-california-02-27-2027/event/0900654400F31B9A"
   },
   {
     "key": "hollywood palladium|03/11/2027|haywire",
@@ -2781,6 +2781,15 @@
     "link": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-hollywood-california-04-04-2027/event/090064B61FAB46C9"
   },
   {
+    "key": "hollywood palladium|04/07/2027|2 day pass - lil texas (4/9 & 4/10)",
+    "venue": "Hollywood Palladium",
+    "day": "Wednesday",
+    "date": "04/07/2027",
+    "time": "12:00 AM",
+    "name": "2 DAY PASS - Lil Texas (4/9 & 4/10)",
+    "link": "https://www.ticketmaster.com/2-day-pass-lil-texas-49-hollywood-california-04-07-2027/event/09006571EDD9DC53"
+  },
+  {
     "key": "hollywood palladium|04/08/2027|basscon presents lil texas",
     "venue": "Hollywood Palladium",
     "day": "Thursday",
@@ -2806,15 +2815,6 @@
     "time": "8:00 PM",
     "name": "Basscon presents Lil Texas",
     "link": "https://www.ticketmaster.com/basscon-presents-lil-texas-hollywood-california-04-10-2027/event/0900656F3F114F8A"
-  },
-  {
-    "key": "hollywood palladium|04/10/2027|2 day pass - lil texas (4/9 & 4/10)",
-    "venue": "Hollywood Palladium",
-    "day": "Saturday",
-    "date": "04/10/2027",
-    "time": "8:00 PM",
-    "name": "2 DAY PASS - Lil Texas (4/9 & 4/10)",
-    "link": "https://www.ticketmaster.com/2-day-pass-lil-texas-49-hollywood-california-04-10-2027/event/09006571EDD9DC53"
   },
   {
     "key": "hollywood palladium|04/15/2027|power trip",
