@@ -9618,5 +9618,35 @@
     "name": "Stoney 10th Anniversary - Live at The Palladium",
     "link": "https://www.ticketmaster.com/stoney-10th-anniversary-live-at-the-hollywood-california-12-09-2026/event/0900656BA1B1A1B6",
     "archived_on": "2026-12-10"
+  },
+  {
+    "key": "intuit dome|12/10/2026|houston rockets vs la clippers",
+    "venue": "Intuit Dome",
+    "day": "Thursday",
+    "date": "12/10/2026",
+    "time": "7:30 PM",
+    "name": "Houston Rockets vs LA Clippers",
+    "link": "https://intuitdome.com/events/event-schedule/4309?type=games&utm_source=IDwebsite&utm_medium=eventdetail&utm_campaign=SGT_2627&utm_content=SGT2627_EST_261210",
+    "archived_on": "2026-12-11"
+  },
+  {
+    "key": "crypto.com arena|12/10/2026|utah jazz vs los angeles lakers",
+    "venue": "Crypto.com Arena",
+    "day": "Thursday",
+    "date": "12/10/2026",
+    "time": "7:00 PM",
+    "name": "Utah Jazz vs Los Angeles Lakers",
+    "link": "https://www.cryptoarena.com/events/detail/lakersjazz121026",
+    "archived_on": "2026-12-11"
+  },
+  {
+    "key": "la convention center|12/10/2026|st. john's holiday party",
+    "venue": "LA Convention Center",
+    "day": "Thursday",
+    "date": "12/10/2026",
+    "time": "TBA",
+    "name": "St. John's Holiday Party",
+    "link": "https://www.laconventioncenter.com/events/detail/st-johns-holiday-party",
+    "archived_on": "2026-12-11"
   }
 ]
