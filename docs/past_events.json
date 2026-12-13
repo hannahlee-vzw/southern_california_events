@@ -9678,5 +9678,75 @@
     "name": "BASSRUSH presents Virtual Riot & Blanke - Far From Home Tour",
     "link": "https://www.ticketmaster.com/bassrush-presents-virtual-riot-blanke-far-hollywood-california-12-11-2026/event/090064D6B46E7E1D",
     "archived_on": "2026-12-12"
+  },
+  {
+    "key": "sofi stadium|12/12/2026|la card show at sofi stadium – la card show, the world-famous collectible and culture event, is bringing its electric energy to the iconic sofi stadium for a 2-day event full of trading cards, collectibles, music, food, giveaways, meet and greets and more!",
+    "venue": "SoFi Stadium",
+    "day": "Saturday",
+    "date": "12/12/2026",
+    "time": "TBA",
+    "name": "LA CARD SHOW at SoFi Stadium – LA CARD SHOW, the world-famous collectible and culture event, is bringing its electric energy to the iconic SoFi Stadium for a 2-day event full of trading cards, collectibles, music, food, giveaways, meet and greets and more!",
+    "link": "https://www.sofistadium.com/events/detail/la-card-show-sofi-2026",
+    "archived_on": "2026-12-13"
+  },
+  {
+    "key": "kia forum|12/12/2026|kroq almost acoustic christmas",
+    "venue": "Kia Forum",
+    "day": "Saturday",
+    "date": "12/12/2026",
+    "time": "7:00 PM",
+    "name": "KROQ ALMOST ACOUSTIC CHRISTMAS",
+    "link": "https://thekiaforum.com/event/kroq-almost-acoustic-christmas-5/",
+    "archived_on": "2026-12-13"
+  },
+  {
+    "key": "crypto.com arena|12/12/2026|vancouver canucks vs los angeles kings",
+    "venue": "Crypto.com Arena",
+    "day": "Saturday",
+    "date": "12/12/2026",
+    "time": "7:00 PM",
+    "name": "Vancouver Canucks vs Los Angeles Kings",
+    "link": "https://www.cryptoarena.com/events/detail/kingscanucks121226",
+    "archived_on": "2026-12-13"
+  },
+  {
+    "key": "l.a. memorial coliseum|12/12/2026|john summit – ctrl escape tour",
+    "venue": "L.A. Memorial Coliseum",
+    "day": "Saturday",
+    "date": "12/12/2026",
+    "time": "TBA",
+    "name": "JOHN SUMMIT – CTRL ESCAPE TOUR",
+    "link": "https://www.lacoliseum.com/events/john-summit-ctrl-escape-tour/",
+    "archived_on": "2026-12-13"
+  },
+  {
+    "key": "la convention center|12/12/2026|spirit royale cheer: marquee championship los angeles",
+    "venue": "LA Convention Center",
+    "day": "Saturday",
+    "date": "12/12/2026",
+    "time": "TBA",
+    "name": "Spirit Royale Cheer: Marquee Championship Los Angeles",
+    "link": "https://www.laconventioncenter.com/events/detail/spirit-royale-cheer-marquee-los-angeles",
+    "archived_on": "2026-12-13"
+  },
+  {
+    "key": "long beach convention center|12/12/2026|storm large: holiday ordeal",
+    "venue": "Long Beach Convention Center",
+    "day": "Saturday",
+    "date": "12/12/2026",
+    "time": "TBA",
+    "name": "Storm Large: Holiday Ordeal",
+    "link": "https://www.lbentertainmentcenter.com/events/storm-large/",
+    "archived_on": "2026-12-13"
+  },
+  {
+    "key": "long beach convention center|12/12/2026|the long beach nutcracker",
+    "venue": "Long Beach Convention Center",
+    "day": "Saturday",
+    "date": "12/12/2026",
+    "time": "TBA",
+    "name": "The Long Beach Nutcracker",
+    "link": "https://www.lbentertainmentcenter.com/events/lb-nutcracker-2026/",
+    "archived_on": "2026-12-13"
   }
 ]
