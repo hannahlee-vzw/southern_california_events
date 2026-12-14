@@ -9748,5 +9748,25 @@
     "name": "The Long Beach Nutcracker",
     "link": "https://www.lbentertainmentcenter.com/events/lb-nutcracker-2026/",
     "archived_on": "2026-12-13"
+  },
+  {
+    "key": "rose bowl stadium|12/13/2026|rose bowl flea market",
+    "venue": "Rose Bowl Stadium",
+    "day": "Sunday",
+    "date": "12/13/2026",
+    "time": "5:00 AM",
+    "name": "ROSE BOWL FLEA MARKET",
+    "link": "https://www.rosebowlstadium.com/events/details/607/rose-bowl-flea-market",
+    "archived_on": "2026-12-14"
+  },
+  {
+    "key": "hollywood palladium|12/13/2026|purple & red - vinyl room @ the palladium",
+    "venue": "Hollywood Palladium",
+    "day": "Sunday",
+    "date": "12/13/2026",
+    "time": "7:00 PM",
+    "name": "Purple & Red - Vinyl Room @ the Palladium",
+    "link": "https://www.ticketmaster.com/purple-red-vinyl-room-the-palladium-hollywood-california-12-13-2026/event/09006570E21EAD2B",
+    "archived_on": "2026-12-14"
   }
 ]

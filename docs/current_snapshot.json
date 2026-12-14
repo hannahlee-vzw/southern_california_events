@@ -1,14 +1,5 @@
 [
   {
-    "key": "sofi stadium|12/12/2026|la card show at sofi stadium – la card show, the world-famous collectible and culture event, is bringing its electric energy to the iconic sofi stadium for a 2-day event full of trading cards, collectibles, music, food, giveaways, meet and greets and more!",
-    "venue": "SoFi Stadium",
-    "day": "Saturday",
-    "date": "12/12/2026",
-    "time": "TBA",
-    "name": "LA CARD SHOW at SoFi Stadium – LA CARD SHOW, the world-famous collectible and culture event, is bringing its electric energy to the iconic SoFi Stadium for a 2-day event full of trading cards, collectibles, music, food, giveaways, meet and greets and more!",
-    "link": "https://www.sofistadium.com/events/detail/la-card-show-sofi-2026"
-  },
-  {
     "key": "sofi stadium|12/17/2026|chargers vs. 49ers – week 15",
     "venue": "SoFi Stadium",
     "day": "Thursday",
@@ -1071,15 +1062,6 @@
     "link": "https://thekiaforum.com/event/fontaines-d-c/"
   },
   {
-    "key": "kia forum|12/12/2027|kroq almost acoustic christmas",
-    "venue": "Kia Forum",
-    "day": "Sunday",
-    "date": "12/12/2027",
-    "time": "7:00 PM",
-    "name": "KROQ ALMOST ACOUSTIC CHRISTMAS",
-    "link": "https://thekiaforum.com/event/kroq-almost-acoustic-christmas-5/"
-  },
-  {
     "key": "dignity health sports park|01/12/2027|uswnt vs panama",
     "venue": "Dignity Health Sports Park",
     "day": "Tuesday",
@@ -1159,15 +1141,6 @@
     "time": "TBA",
     "name": "Leagues Cup: Vancouver Whitecaps FC vs Club América",
     "link": "https://www.dignityhealthsportspark.com/events/detail/leagues-cup-vancouver-whitecaps-fc-vs-club-america"
-  },
-  {
-    "key": "rose bowl stadium|12/13/2026|rose bowl flea market",
-    "venue": "Rose Bowl Stadium",
-    "day": "Sunday",
-    "date": "12/13/2026",
-    "time": "5:00 AM",
-    "name": "ROSE BOWL FLEA MARKET",
-    "link": "https://www.rosebowlstadium.com/events/details/607/rose-bowl-flea-market"
   },
   {
     "key": "rose bowl stadium|12/26/2026|holiday tours",
@@ -2052,19 +2025,10 @@
     "link": "https://www.lacoliseum.com/events/usc-commencement-2027/"
   },
   {
-    "key": "l.a. memorial coliseum|12/12/2027|john summit – ctrl escape tour",
-    "venue": "L.A. Memorial Coliseum",
-    "day": "Sunday",
-    "date": "12/12/2027",
-    "time": "TBA",
-    "name": "JOHN SUMMIT – CTRL ESCAPE TOUR",
-    "link": "https://www.lacoliseum.com/events/john-summit-ctrl-escape-tour/"
-  },
-  {
-    "key": "la convention center|12/12/2026|spirit royale cheer: marquee championship los angeles",
+    "key": "la convention center|12/13/2026|spirit royale cheer: marquee championship los angeles",
     "venue": "LA Convention Center",
-    "day": "Saturday",
-    "date": "12/12/2026",
+    "day": "Sunday",
+    "date": "12/13/2026",
     "time": "TBA",
     "name": "Spirit Royale Cheer: Marquee Championship Los Angeles",
     "link": "https://www.laconventioncenter.com/events/detail/spirit-royale-cheer-marquee-los-angeles"
@@ -3042,13 +3006,13 @@
     "link": "https://www.lbentertainmentcenter.com/events/long-beach-grand-prix-2027/"
   },
   {
-    "key": "long beach convention center|12/12/2027|storm large: holiday ordeal",
+    "key": "long beach convention center|04/22/2027|dr. aomawa shields",
     "venue": "Long Beach Convention Center",
-    "day": "Sunday",
-    "date": "12/12/2027",
+    "day": "Thursday",
+    "date": "04/22/2027",
     "time": "TBA",
-    "name": "Storm Large: Holiday Ordeal",
-    "link": "https://www.lbentertainmentcenter.com/events/storm-large/"
+    "name": "Dr. Aomawa Shields",
+    "link": "https://www.lbentertainmentcenter.com/events/aomawa-shields/"
   },
   {
     "key": "long beach convention center|12/12/2027|the long beach nutcracker",
