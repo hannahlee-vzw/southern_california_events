@@ -9768,5 +9768,35 @@
     "name": "Purple & Red - Vinyl Room @ the Palladium",
     "link": "https://www.ticketmaster.com/purple-red-vinyl-room-the-palladium-hollywood-california-12-13-2026/event/09006570E21EAD2B",
     "archived_on": "2026-12-14"
+  },
+  {
+    "key": "kia forum|12/14/2026|gracie abrams – the look at my life tour",
+    "venue": "Kia Forum",
+    "day": "Monday",
+    "date": "12/14/2026",
+    "time": "7:00 PM",
+    "name": "GRACIE ABRAMS – The Look at My Life Tour",
+    "link": "https://thekiaforum.com/event/gracie-abrams-5/",
+    "archived_on": "2026-12-15"
+  },
+  {
+    "key": "crypto.com arena|12/14/2026|new orleans pelicans vs los angeles lakers",
+    "venue": "Crypto.com Arena",
+    "day": "Monday",
+    "date": "12/14/2026",
+    "time": "7:00 PM",
+    "name": "New Orleans Pelicans vs Los Angeles Lakers",
+    "link": "https://www.cryptoarena.com/events/detail/lakerspelicans121226",
+    "archived_on": "2026-12-15"
+  },
+  {
+    "key": "la convention center|12/13/2026|spirit royale cheer: marquee championship los angeles",
+    "venue": "LA Convention Center",
+    "day": "Sunday",
+    "date": "12/13/2026",
+    "time": "TBA",
+    "name": "Spirit Royale Cheer: Marquee Championship Los Angeles",
+    "link": "https://www.laconventioncenter.com/events/detail/spirit-royale-cheer-marquee-los-angeles",
+    "archived_on": "2026-12-15"
   }
 ]

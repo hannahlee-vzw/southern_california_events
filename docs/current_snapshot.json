@@ -738,15 +738,6 @@
     "link": "https://www.intuitdome.com/events/event-schedule"
   },
   {
-    "key": "kia forum|12/14/2026|gracie abrams – the look at my life tour",
-    "venue": "Kia Forum",
-    "day": "Monday",
-    "date": "12/14/2026",
-    "time": "7:00 PM",
-    "name": "GRACIE ABRAMS – The Look at My Life Tour",
-    "link": "https://thekiaforum.com/event/gracie-abrams-5/"
-  },
-  {
     "key": "kia forum|12/16/2026|wang leehom",
     "venue": "Kia Forum",
     "day": "Wednesday",
@@ -1350,15 +1341,6 @@
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
   },
   {
-    "key": "crypto.com arena|12/14/2026|new orleans pelicans vs los angeles lakers",
-    "venue": "Crypto.com Arena",
-    "day": "Monday",
-    "date": "12/14/2026",
-    "time": "7:00 PM",
-    "name": "New Orleans Pelicans vs Los Angeles Lakers",
-    "link": "https://www.cryptoarena.com/events/detail/lakerspelicans121226"
-  },
-  {
     "key": "crypto.com arena|12/17/2026|disney on ice presents jump in!",
     "venue": "Crypto.com Arena",
     "day": "Thursday",
@@ -1836,6 +1818,15 @@
     "link": "https://www.cryptoarena.com/events/detail/lakershawks031927"
   },
   {
+    "key": "crypto.com arena|03/20/2027|siavash ghomayshi – a historic farewell",
+    "venue": "Crypto.com Arena",
+    "day": "Saturday",
+    "date": "03/20/2027",
+    "time": "7:00 PM",
+    "name": "Siavash Ghomayshi – A Historic Farewell",
+    "link": "https://www.cryptoarena.com/events/detail/siavashghomayshi27"
+  },
+  {
     "key": "crypto.com arena|03/21/2027|dallas mavericks vs los angeles lakers",
     "venue": "Crypto.com Arena",
     "day": "Sunday",
@@ -1971,6 +1962,24 @@
     "link": "https://www.cryptoarena.com/events/detail/yurilucero041727"
   },
   {
+    "key": "crypto.com arena|05/09/2027|los angeles sparks vs seattle storm",
+    "venue": "Crypto.com Arena",
+    "day": "Sunday",
+    "date": "05/09/2027",
+    "time": "3:00 PM",
+    "name": "Los Angeles Sparks vs Seattle Storm",
+    "link": "https://www.cryptoarena.com/events/detail/sparksstorm050927"
+  },
+  {
+    "key": "crypto.com arena|05/12/2027|los angeles sparks vs chicago sky",
+    "venue": "Crypto.com Arena",
+    "day": "Wednesday",
+    "date": "05/12/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Chicago Sky",
+    "link": "https://www.cryptoarena.com/events/detail/sparkssky0501227"
+  },
+  {
     "key": "crypto.com arena|05/21/2027|jhené aiko presents: ark to agartha - a westside whimsy experience – with special guest h.e.r. featuring swae lee and karri",
     "venue": "Crypto.com Arena",
     "day": "Friday",
@@ -1978,6 +1987,60 @@
     "time": "TBA",
     "name": "Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Experience – With Special Guest H.E.R. Featuring Swae Lee and Karri",
     "link": "https://www.cryptoarena.com/events/detail/jheneaiko052127"
+  },
+  {
+    "key": "crypto.com arena|05/26/2027|los angeles sparks vs new york liberty",
+    "venue": "Crypto.com Arena",
+    "day": "Wednesday",
+    "date": "05/26/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs New York Liberty",
+    "link": "https://www.cryptoarena.com/events/detail/sparksliberty055627"
+  },
+  {
+    "key": "crypto.com arena|05/29/2027|los angeles sparks vs portland fire",
+    "venue": "Crypto.com Arena",
+    "day": "Saturday",
+    "date": "05/29/2027",
+    "time": "2:00 PM",
+    "name": "Los Angeles Sparks vs Portland Fire",
+    "link": "https://www.cryptoarena.com/events/detail/sparksfire052927"
+  },
+  {
+    "key": "crypto.com arena|06/01/2027|los angeles sparks vs phoenix mercury – commissioner's cup",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "06/01/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Phoenix Mercury – Commissioner's Cup",
+    "link": "https://www.cryptoarena.com/events/detail/sparksmercury060127"
+  },
+  {
+    "key": "crypto.com arena|06/12/2027|los angeles sparks vs seattle storm – commissioner's cup",
+    "venue": "Crypto.com Arena",
+    "day": "Saturday",
+    "date": "06/12/2027",
+    "time": "6:00 PM",
+    "name": "Los Angeles Sparks vs Seattle Storm – Commissioner's Cup",
+    "link": "https://www.cryptoarena.com/events/detail/sparksstorm061227"
+  },
+  {
+    "key": "crypto.com arena|06/15/2027|los angeles sparks vs golden state valkyries – commissioner's cup",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "06/15/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Golden State Valkyries – Commissioner's Cup",
+    "link": "https://www.cryptoarena.com/events/detail/sparksvalkyries061527"
+  },
+  {
+    "key": "crypto.com arena|06/22/2027|los angeles sparks vs dallas wings",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "06/22/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Dallas Wings",
+    "link": "https://www.cryptoarena.com/events/detail/sparkswings061827"
   },
   {
     "key": "crypto.com arena|06/26/2027|hot wheels stunt show",
@@ -1989,6 +2052,69 @@
     "link": "https://www.cryptoarena.com/events/detail/hotwheelsstuntshow27"
   },
   {
+    "key": "crypto.com arena|07/06/2027|los angeles sparks vs washington mystics",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "07/06/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Washington Mystics",
+    "link": "https://www.cryptoarena.com/events/detail/sparksmystics070627"
+  },
+  {
+    "key": "crypto.com arena|07/09/2027|los angeles sparks vs minnesota lynx",
+    "venue": "Crypto.com Arena",
+    "day": "Friday",
+    "date": "07/09/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Minnesota Lynx",
+    "link": "https://www.cryptoarena.com/events/detail/sparkslynx070927"
+  },
+  {
+    "key": "crypto.com arena|07/15/2027|los angeles sparks vs houston comets",
+    "venue": "Crypto.com Arena",
+    "day": "Thursday",
+    "date": "07/15/2027",
+    "time": "12:00 PM",
+    "name": "Los Angeles Sparks vs Houston Comets",
+    "link": "https://www.cryptoarena.com/events/detail/sparkscomets071527"
+  },
+  {
+    "key": "crypto.com arena|07/16/2027|los angeles sparks vs atlanta dream",
+    "venue": "Crypto.com Arena",
+    "day": "Friday",
+    "date": "07/16/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Atlanta Dream",
+    "link": "https://www.cryptoarena.com/events/detail/sparksdream071627"
+  },
+  {
+    "key": "crypto.com arena|07/20/2027|los angeles sparks vs dallas wings",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "07/20/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Dallas Wings",
+    "link": "https://www.cryptoarena.com/events/detail/sparkswings072027"
+  },
+  {
+    "key": "crypto.com arena|07/23/2027|los angeles sparks vs chicago sky",
+    "venue": "Crypto.com Arena",
+    "day": "Friday",
+    "date": "07/23/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Chicago Sky",
+    "link": "https://www.cryptoarena.com/events/detail/sparkssky072327"
+  },
+  {
+    "key": "crypto.com arena|07/25/2027|los angeles sparks vs las vegas aces",
+    "venue": "Crypto.com Arena",
+    "day": "Sunday",
+    "date": "07/25/2027",
+    "time": "5:00 PM",
+    "name": "Los Angeles Sparks vs Las Vegas Aces",
+    "link": "https://www.cryptoarena.com/events/detail/sparksaces072527"
+  },
+  {
     "key": "crypto.com arena|07/30/2027|kpop demon hunters golden world tour",
     "venue": "Crypto.com Arena",
     "day": "Friday",
@@ -1996,6 +2122,96 @@
     "time": "TBA",
     "name": "KPop Demon Hunters Golden World Tour",
     "link": "https://www.cryptoarena.com/events/detail/kpopdemonhunters27"
+  },
+  {
+    "key": "crypto.com arena|08/03/2027|los angeles sparks vs las vegas aces",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "08/03/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Las Vegas Aces",
+    "link": "https://www.cryptoarena.com/events/detail/sparksaces080327"
+  },
+  {
+    "key": "crypto.com arena|08/05/2027|los angeles sparks vs washington mystics",
+    "venue": "Crypto.com Arena",
+    "day": "Thursday",
+    "date": "08/05/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Washington Mystics",
+    "link": "https://www.cryptoarena.com/events/detail/sparksmystics080527"
+  },
+  {
+    "key": "crypto.com arena|08/17/2027|los angeles sparks vs phoenix mercury",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "08/17/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Phoenix Mercury",
+    "link": "https://www.cryptoarena.com/events/detail/sparksmercury090127"
+  },
+  {
+    "key": "crypto.com arena|08/19/2027|los angeles sparks vs toronto tempo",
+    "venue": "Crypto.com Arena",
+    "day": "Thursday",
+    "date": "08/19/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Toronto Tempo",
+    "link": "https://www.cryptoarena.com/events/detail/sparkstempo071227"
+  },
+  {
+    "key": "crypto.com arena|08/20/2027|los angeles sparks vs golden state valkyries",
+    "venue": "Crypto.com Arena",
+    "day": "Friday",
+    "date": "08/20/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Golden State Valkyries",
+    "link": "https://www.cryptoarena.com/events/detail/sparksvalkyries082027"
+  },
+  {
+    "key": "crypto.com arena|08/23/2027|los angeles sparks vs houston comets",
+    "venue": "Crypto.com Arena",
+    "day": "Monday",
+    "date": "08/23/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Houston Comets",
+    "link": "https://www.cryptoarena.com/events/detail/sparkscomets082327"
+  },
+  {
+    "key": "crypto.com arena|08/31/2027|los angeles sparks vs new york liberty",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "08/31/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs New York Liberty",
+    "link": "https://www.cryptoarena.com/events/detail/sparksliberty062227"
+  },
+  {
+    "key": "crypto.com arena|09/05/2027|los angeles sparks vs indiana fever",
+    "venue": "Crypto.com Arena",
+    "day": "Sunday",
+    "date": "09/05/2027",
+    "time": "5:00 PM",
+    "name": "Los Angeles Sparks vs Indiana Fever",
+    "link": "https://www.cryptoarena.com/events/detail/sparksfever090527"
+  },
+  {
+    "key": "crypto.com arena|09/07/2027|los angeles sparks vs minnesota lynx",
+    "venue": "Crypto.com Arena",
+    "day": "Tuesday",
+    "date": "09/07/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Minnesota Lynx",
+    "link": "https://www.cryptoarena.com/events/detail/sparkslynx090727"
+  },
+  {
+    "key": "crypto.com arena|09/16/2027|los angeles sparks vs portland fire",
+    "venue": "Crypto.com Arena",
+    "day": "Thursday",
+    "date": "09/16/2027",
+    "time": "7:00 PM",
+    "name": "Los Angeles Sparks vs Portland Fire",
+    "link": "https://www.cryptoarena.com/events/detail/sparksfire091627"
   },
   {
     "key": "crypto.com arena|TBA|ncaa west regional",
@@ -2023,15 +2239,6 @@
     "time": "TBA",
     "name": "USC Commencement",
     "link": "https://www.lacoliseum.com/events/usc-commencement-2027/"
-  },
-  {
-    "key": "la convention center|12/13/2026|spirit royale cheer: marquee championship los angeles",
-    "venue": "LA Convention Center",
-    "day": "Sunday",
-    "date": "12/13/2026",
-    "time": "TBA",
-    "name": "Spirit Royale Cheer: Marquee Championship Los Angeles",
-    "link": "https://www.laconventioncenter.com/events/detail/spirit-royale-cheer-marquee-los-angeles"
   },
   {
     "key": "la convention center|12/18/2026|copa toque futsal festival",
@@ -2383,15 +2590,6 @@
     "time": "8:00 PM",
     "name": "The Legend of Zelda – 40th Anniversary Concert",
     "link": "https://www.hollywoodbowl.com/events/performances/4909/2027-08-25/the-legend-of-zelda"
-  },
-  {
-    "key": "hollywood palladium|12/13/2026|purple & red - vinyl room @ the palladium",
-    "venue": "Hollywood Palladium",
-    "day": "Sunday",
-    "date": "12/13/2026",
-    "time": "7:00 PM",
-    "name": "Purple & Red - Vinyl Room @ the Palladium",
-    "link": "https://www.ticketmaster.com/purple-red-vinyl-room-the-palladium-hollywood-california-12-13-2026/event/09006570E21EAD2B"
   },
   {
     "key": "hollywood palladium|12/15/2026|trippie redd - the non-disclosure agreement tour",
@@ -2997,6 +3195,15 @@
     "link": "https://www.lbentertainmentcenter.com/events/hw-stunt-show/"
   },
   {
+    "key": "long beach convention center|04/08/2027|bonnie raitt",
+    "venue": "Long Beach Convention Center",
+    "day": "Thursday",
+    "date": "04/08/2027",
+    "time": "TBA",
+    "name": "Bonnie Raitt",
+    "link": "https://www.lbentertainmentcenter.com/events/bonnie-raitt/"
+  },
+  {
     "key": "long beach convention center|04/16/2027|acura grand prix of long beach 2027",
     "venue": "Long Beach Convention Center",
     "day": "Friday",
@@ -3004,15 +3211,6 @@
     "time": "TBA",
     "name": "Acura Grand Prix of Long Beach 2027",
     "link": "https://www.lbentertainmentcenter.com/events/long-beach-grand-prix-2027/"
-  },
-  {
-    "key": "long beach convention center|04/22/2027|dr. aomawa shields",
-    "venue": "Long Beach Convention Center",
-    "day": "Thursday",
-    "date": "04/22/2027",
-    "time": "TBA",
-    "name": "Dr. Aomawa Shields",
-    "link": "https://www.lbentertainmentcenter.com/events/aomawa-shields/"
   },
   {
     "key": "long beach convention center|12/12/2027|the long beach nutcracker",
