@@ -1062,6 +1062,15 @@
     "link": "https://www.dignityhealthsportspark.com/events/detail/uswnt-vs-panama"
   },
   {
+    "key": "dignity health sports park|02/13/2027|preseason: la galaxy vs toronto fc",
+    "venue": "Dignity Health Sports Park",
+    "day": "Saturday",
+    "date": "02/13/2027",
+    "time": "TBA",
+    "name": "Preseason: LA Galaxy vs Toronto FC",
+    "link": "https://www.dignityhealthsportspark.com/events/detail/preseason-la-galaxy-vs-toronto-fc"
+  },
+  {
     "key": "dignity health sports park|02/20/2027|la galaxy vs st. louis city sc",
     "venue": "Dignity Health Sports Park",
     "day": "Saturday",
@@ -2970,6 +2979,15 @@
     "link": "https://www.ticketmaster.com/lsdream-bee-here-now-tour-hollywood-california-04-23-2027/event/09006562B0958625"
   },
   {
+    "key": "hollywood palladium|04/24/2027|mayday parade",
+    "venue": "Hollywood Palladium",
+    "day": "Saturday",
+    "date": "04/24/2027",
+    "time": "6:00 PM",
+    "name": "Mayday Parade",
+    "link": "https://www.ticketmaster.com/mayday-parade-hollywood-california-04-24-2027/event/0900658BC84F126F"
+  },
+  {
     "key": "hollywood palladium|05/20/2027|tori kelly - god must really love me world tour",
     "venue": "Hollywood Palladium",
     "day": "Thursday",
@@ -3195,12 +3213,12 @@
     "link": "https://www.lbentertainmentcenter.com/events/hw-stunt-show/"
   },
   {
-    "key": "long beach convention center|04/08/2027|bonnie raitt",
+    "key": "long beach convention center|04/08/2027|bonnie raitt: live 2027",
     "venue": "Long Beach Convention Center",
     "day": "Thursday",
     "date": "04/08/2027",
     "time": "TBA",
-    "name": "Bonnie Raitt",
+    "name": "Bonnie Raitt: Live 2027",
     "link": "https://www.lbentertainmentcenter.com/events/bonnie-raitt/"
   },
   {
