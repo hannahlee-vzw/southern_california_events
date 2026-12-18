@@ -9808,5 +9808,45 @@
     "name": "Trippie Redd - The Non-disclosure Agreement Tour",
     "link": "https://www.ticketmaster.com/trippie-redd-the-nondisclosure-agreement-tour-hollywood-california-12-15-2026/event/090065303EFFBE81",
     "archived_on": "2026-12-16"
+  },
+  {
+    "key": "sofi stadium|12/17/2026|chargers vs. 49ers – week 15",
+    "venue": "SoFi Stadium",
+    "day": "Thursday",
+    "date": "12/17/2026",
+    "time": "5:15 PM",
+    "name": "Chargers vs. 49ers – Week 15",
+    "link": "https://www.sofistadium.com/events/detail/chargers-49ers-2026",
+    "archived_on": "2026-12-18"
+  },
+  {
+    "key": "kia forum|12/16/2026|wang leehom",
+    "venue": "Kia Forum",
+    "day": "Wednesday",
+    "date": "12/16/2026",
+    "time": "7:00 PM",
+    "name": "WANG LEEHOM",
+    "link": "https://thekiaforum.com/event/wang-leehom/",
+    "archived_on": "2026-12-18"
+  },
+  {
+    "key": "crypto.com arena|12/17/2026|disney on ice presents jump in!",
+    "venue": "Crypto.com Arena",
+    "day": "Thursday",
+    "date": "12/17/2026",
+    "time": "TBA",
+    "name": "Disney on Ice Presents Jump In!",
+    "link": "https://www.cryptoarena.com/events/detail/disneyonice26",
+    "archived_on": "2026-12-18"
+  },
+  {
+    "key": "hollywood palladium|12/17/2026|mixed feelings presents - kim petras: de-tour",
+    "venue": "Hollywood Palladium",
+    "day": "Thursday",
+    "date": "12/17/2026",
+    "time": "7:00 PM",
+    "name": "Mixed Feelings Presents - Kim Petras: De-Tour",
+    "link": "https://www.ticketmaster.com/mixed-feelings-presents-kim-petras-detour-hollywood-california-12-17-2026/event/090065371323C327",
+    "archived_on": "2026-12-18"
   }
 ]
