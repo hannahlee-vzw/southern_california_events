@@ -135,15 +135,6 @@
     "link": "https://www.sofistadium.com/events/detail/cfb"
   },
   {
-    "key": "intuit dome|12/19/2026|stevie wonder",
-    "venue": "Intuit Dome",
-    "day": "Saturday",
-    "date": "12/19/2026",
-    "time": "8:00 PM",
-    "name": "Stevie Wonder",
-    "link": "https://www.intuitdome.com/events/event-schedule/4627?utm_source=eventschedule&utm_medium=IDwebsite&utm_campaign=IDevents26&utm_content=stevie_wonder_261219"
-  },
-  {
     "key": "intuit dome|12/20/2026|indiana pacers vs la clippers",
     "venue": "Intuit Dome",
     "day": "Sunday",
@@ -727,15 +718,6 @@
     "time": "12:00 PM",
     "name": "Laver Cup 2027",
     "link": "https://www.intuitdome.com/events/event-schedule"
-  },
-  {
-    "key": "kia forum|12/19/2026|gracie abrams – the look at my life tour",
-    "venue": "Kia Forum",
-    "day": "Saturday",
-    "date": "12/19/2026",
-    "time": "7:00 PM",
-    "name": "GRACIE ABRAMS – The Look at My Life Tour",
-    "link": "https://thekiaforum.com/event/gracie-abrams-4/"
   },
   {
     "key": "kia forum|12/20/2026|gracie abrams – the look at my life tour",
@@ -1323,11 +1305,11 @@
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
   },
   {
-    "key": "crypto.com arena|12/19/2026|disney on ice presents jump in!",
+    "key": "crypto.com arena|12/20/2026|disney on ice presents jump in!",
     "venue": "Crypto.com Arena",
-    "day": "Saturday",
-    "date": "12/19/2026",
-    "time": "TBA",
+    "day": "Sunday",
+    "date": "12/20/2026",
+    "time": "11:00 AM",
     "name": "Disney on Ice Presents Jump In!",
     "link": "https://www.cryptoarena.com/events/detail/disneyonice26"
   },
@@ -2223,19 +2205,19 @@
     "link": "https://www.lacoliseum.com/events/usc-commencement-2027/"
   },
   {
-    "key": "la convention center|12/19/2026|copa toque futsal festival",
+    "key": "la convention center|12/20/2026|copa toque futsal festival",
     "venue": "LA Convention Center",
-    "day": "Saturday",
-    "date": "12/19/2026",
+    "day": "Sunday",
+    "date": "12/20/2026",
     "time": "TBA",
     "name": "Copa Toque Futsal Festival",
     "link": "https://www.laconventioncenter.com/events/detail/copa-toque-festival-2026"
   },
   {
-    "key": "la convention center|12/19/2026|collect-a-con los angeles",
+    "key": "la convention center|12/20/2026|collect-a-con los angeles",
     "venue": "LA Convention Center",
-    "day": "Saturday",
-    "date": "12/19/2026",
+    "day": "Sunday",
+    "date": "12/20/2026",
     "time": "TBA",
     "name": "Collect-A-Con Los Angeles",
     "link": "https://www.laconventioncenter.com/events/detail/collect-a-con-los-angeles-december-2026"
@@ -2572,15 +2554,6 @@
     "time": "8:00 PM",
     "name": "The Legend of Zelda – 40th Anniversary Concert",
     "link": "https://www.hollywoodbowl.com/events/performances/4909/2027-08-25/the-legend-of-zelda"
-  },
-  {
-    "key": "hollywood palladium|12/19/2026|earl sweatshirt & mike home on the range tour 2026",
-    "venue": "Hollywood Palladium",
-    "day": "Saturday",
-    "date": "12/19/2026",
-    "time": "7:00 PM",
-    "name": "Earl Sweatshirt & MIKE Home on the Range Tour 2026",
-    "link": "https://www.ticketmaster.com/earl-sweatshirt-mike-home-on-the-hollywood-california-12-19-2026/event/09006466BA1DF6D7"
   },
   {
     "key": "hollywood palladium|01/02/2027|azyr",
@@ -2970,15 +2943,6 @@
     "link": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-hollywood-california-05-27-2027/event/0900657EE6EEAD6C"
   },
   {
-    "key": "long beach convention center|12/19/2026|sugar & booze with ana gasteyer",
-    "venue": "Long Beach Convention Center",
-    "day": "Saturday",
-    "date": "12/19/2026",
-    "time": "TBA",
-    "name": "Sugar & Booze with Ana Gasteyer",
-    "link": "https://www.lbentertainmentcenter.com/events/sugar-booze-ana-gasteyer/"
-  },
-  {
     "key": "long beach convention center|12/31/2026|disney on ice presents jump in!",
     "venue": "Long Beach Convention Center",
     "day": "Thursday",
@@ -3175,6 +3139,15 @@
     "time": "TBA",
     "name": "Acura Grand Prix of Long Beach 2027",
     "link": "https://www.lbentertainmentcenter.com/events/long-beach-grand-prix-2027/"
+  },
+  {
+    "key": "long beach convention center|04/22/2027|dr. aomawa shields",
+    "venue": "Long Beach Convention Center",
+    "day": "Thursday",
+    "date": "04/22/2027",
+    "time": "TBA",
+    "name": "Dr. Aomawa Shields",
+    "link": "https://www.lbentertainmentcenter.com/events/aomawa-shields/"
   },
   {
     "key": "long beach convention center|12/12/2027|the long beach nutcracker",

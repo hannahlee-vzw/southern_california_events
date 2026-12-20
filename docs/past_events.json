@@ -9888,5 +9888,75 @@
     "name": "Beartooth: Pure Ecstasy World Tour",
     "link": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-hollywood-california-12-18-2026/event/090064AB1333BE7A",
     "archived_on": "2026-12-19"
+  },
+  {
+    "key": "intuit dome|12/19/2026|stevie wonder",
+    "venue": "Intuit Dome",
+    "day": "Saturday",
+    "date": "12/19/2026",
+    "time": "8:00 PM",
+    "name": "Stevie Wonder",
+    "link": "https://www.intuitdome.com/events/event-schedule/4627?utm_source=eventschedule&utm_medium=IDwebsite&utm_campaign=IDevents26&utm_content=stevie_wonder_261219",
+    "archived_on": "2026-12-20"
+  },
+  {
+    "key": "kia forum|12/19/2026|gracie abrams – the look at my life tour",
+    "venue": "Kia Forum",
+    "day": "Saturday",
+    "date": "12/19/2026",
+    "time": "7:00 PM",
+    "name": "GRACIE ABRAMS – The Look at My Life Tour",
+    "link": "https://thekiaforum.com/event/gracie-abrams-4/",
+    "archived_on": "2026-12-20"
+  },
+  {
+    "key": "crypto.com arena|12/19/2026|disney on ice presents jump in!",
+    "venue": "Crypto.com Arena",
+    "day": "Saturday",
+    "date": "12/19/2026",
+    "time": "TBA",
+    "name": "Disney on Ice Presents Jump In!",
+    "link": "https://www.cryptoarena.com/events/detail/disneyonice26",
+    "archived_on": "2026-12-20"
+  },
+  {
+    "key": "la convention center|12/19/2026|copa toque futsal festival",
+    "venue": "LA Convention Center",
+    "day": "Saturday",
+    "date": "12/19/2026",
+    "time": "TBA",
+    "name": "Copa Toque Futsal Festival",
+    "link": "https://www.laconventioncenter.com/events/detail/copa-toque-festival-2026",
+    "archived_on": "2026-12-20"
+  },
+  {
+    "key": "la convention center|12/19/2026|collect-a-con los angeles",
+    "venue": "LA Convention Center",
+    "day": "Saturday",
+    "date": "12/19/2026",
+    "time": "TBA",
+    "name": "Collect-A-Con Los Angeles",
+    "link": "https://www.laconventioncenter.com/events/detail/collect-a-con-los-angeles-december-2026",
+    "archived_on": "2026-12-20"
+  },
+  {
+    "key": "hollywood palladium|12/19/2026|earl sweatshirt & mike home on the range tour 2026",
+    "venue": "Hollywood Palladium",
+    "day": "Saturday",
+    "date": "12/19/2026",
+    "time": "7:00 PM",
+    "name": "Earl Sweatshirt & MIKE Home on the Range Tour 2026",
+    "link": "https://www.ticketmaster.com/earl-sweatshirt-mike-home-on-the-hollywood-california-12-19-2026/event/09006466BA1DF6D7",
+    "archived_on": "2026-12-20"
+  },
+  {
+    "key": "long beach convention center|12/19/2026|sugar & booze with ana gasteyer",
+    "venue": "Long Beach Convention Center",
+    "day": "Saturday",
+    "date": "12/19/2026",
+    "time": "TBA",
+    "name": "Sugar & Booze with Ana Gasteyer",
+    "link": "https://www.lbentertainmentcenter.com/events/sugar-booze-ana-gasteyer/",
+    "archived_on": "2026-12-20"
   }
 ]
