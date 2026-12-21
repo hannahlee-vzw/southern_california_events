@@ -1,14 +1,5 @@
 [
   {
-    "key": "sofi stadium|12/20/2026|rams vs. cowboys – week 15",
-    "venue": "SoFi Stadium",
-    "day": "Sunday",
-    "date": "12/20/2026",
-    "time": "1:25 PM",
-    "name": "Rams vs. Cowboys – Week 15",
-    "link": "https://www.sofistadium.com/events/detail/rams-cowboys-2026"
-  },
-  {
     "key": "sofi stadium|TBA|chargers vs. chiefs – week 17",
     "venue": "SoFi Stadium",
     "day": "TBA",
@@ -133,15 +124,6 @@
     "time": "7:00 PM",
     "name": "Stanford vs Notre Dame – November 27, 2027",
     "link": "https://www.sofistadium.com/events/detail/cfb"
-  },
-  {
-    "key": "intuit dome|12/20/2026|indiana pacers vs la clippers",
-    "venue": "Intuit Dome",
-    "day": "Sunday",
-    "date": "12/20/2026",
-    "time": "7:00 PM",
-    "name": "Indiana Pacers vs LA Clippers",
-    "link": "https://intuitdome.com/events/event-schedule/4278?type=games&utm_source=IDwebsite&utm_medium=eventdetail&utm_campaign=SGT_2627&utm_content=SGT2627_EST_261220"
   },
   {
     "key": "intuit dome|12/21/2026|denver nuggets vs la clippers",
@@ -720,15 +702,6 @@
     "link": "https://www.intuitdome.com/events/event-schedule"
   },
   {
-    "key": "kia forum|12/20/2026|gracie abrams – the look at my life tour",
-    "venue": "Kia Forum",
-    "day": "Sunday",
-    "date": "12/20/2026",
-    "time": "7:00 PM",
-    "name": "GRACIE ABRAMS – The Look at My Life Tour",
-    "link": "https://thekiaforum.com/event/gracie-abrams-3/"
-  },
-  {
     "key": "kia forum|12/22/2026|pentatonix – christmas in the city tour",
     "venue": "Kia Forum",
     "day": "Tuesday",
@@ -1035,6 +1008,15 @@
     "link": "https://www.dignityhealthsportspark.com/events/detail/la-galaxy-vs-st-louis-city-sc-1"
   },
   {
+    "key": "dignity health sports park|02/28/2027|2027 world tennis league",
+    "venue": "Dignity Health Sports Park",
+    "day": "Sunday",
+    "date": "02/28/2027",
+    "time": "TBA",
+    "name": "2027 World Tennis League",
+    "link": "https://www.dignityhealthsportspark.com/events/detail/world-tennis-league"
+  },
+  {
     "key": "dignity health sports park|03/06/2027|la galaxy vs san jose earthquakes",
     "venue": "Dignity Health Sports Park",
     "day": "Saturday",
@@ -1303,15 +1285,6 @@
     "time": "TBD",
     "name": "System Of A Down: Live At The Rose Bowl",
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
-  },
-  {
-    "key": "crypto.com arena|12/20/2026|disney on ice presents jump in!",
-    "venue": "Crypto.com Arena",
-    "day": "Sunday",
-    "date": "12/20/2026",
-    "time": "11:00 AM",
-    "name": "Disney on Ice Presents Jump In!",
-    "link": "https://www.cryptoarena.com/events/detail/disneyonice26"
   },
   {
     "key": "crypto.com arena|12/21/2026|indiana pacers vs los angeles lakers",
@@ -2205,24 +2178,6 @@
     "link": "https://www.lacoliseum.com/events/usc-commencement-2027/"
   },
   {
-    "key": "la convention center|12/20/2026|copa toque futsal festival",
-    "venue": "LA Convention Center",
-    "day": "Sunday",
-    "date": "12/20/2026",
-    "time": "TBA",
-    "name": "Copa Toque Futsal Festival",
-    "link": "https://www.laconventioncenter.com/events/detail/copa-toque-festival-2026"
-  },
-  {
-    "key": "la convention center|12/20/2026|collect-a-con los angeles",
-    "venue": "LA Convention Center",
-    "day": "Sunday",
-    "date": "12/20/2026",
-    "time": "TBA",
-    "name": "Collect-A-Con Los Angeles",
-    "link": "https://www.laconventioncenter.com/events/detail/collect-a-con-los-angeles-december-2026"
-  },
-  {
     "key": "la convention center|01/06/2027|la art show 2027",
     "venue": "LA Convention Center",
     "day": "Wednesday",
@@ -2979,6 +2934,15 @@
     "link": "https://www.lbentertainmentcenter.com/events/abilities-expo-2027/"
   },
   {
+    "key": "long beach convention center|01/21/2027|impressions expo long beach",
+    "venue": "Long Beach Convention Center",
+    "day": "Thursday",
+    "date": "01/21/2027",
+    "time": "TBA",
+    "name": "Impressions Expo Long Beach",
+    "link": "https://www.lbentertainmentcenter.com/events/impressions-expo-lb/"
+  },
+  {
     "key": "long beach convention center|01/22/2027|ali siddiq: the custom fit tour",
     "venue": "Long Beach Convention Center",
     "day": "Friday",
@@ -3148,14 +3112,5 @@
     "time": "TBA",
     "name": "Dr. Aomawa Shields",
     "link": "https://www.lbentertainmentcenter.com/events/aomawa-shields/"
-  },
-  {
-    "key": "long beach convention center|12/12/2027|the long beach nutcracker",
-    "venue": "Long Beach Convention Center",
-    "day": "Sunday",
-    "date": "12/12/2027",
-    "time": "TBA",
-    "name": "The Long Beach Nutcracker",
-    "link": "https://www.lbentertainmentcenter.com/events/lb-nutcracker-2026/"
   }
 ]

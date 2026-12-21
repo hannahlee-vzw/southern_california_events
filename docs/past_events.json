@@ -9958,5 +9958,65 @@
     "name": "Sugar & Booze with Ana Gasteyer",
     "link": "https://www.lbentertainmentcenter.com/events/sugar-booze-ana-gasteyer/",
     "archived_on": "2026-12-20"
+  },
+  {
+    "key": "sofi stadium|12/20/2026|rams vs. cowboys – week 15",
+    "venue": "SoFi Stadium",
+    "day": "Sunday",
+    "date": "12/20/2026",
+    "time": "1:25 PM",
+    "name": "Rams vs. Cowboys – Week 15",
+    "link": "https://www.sofistadium.com/events/detail/rams-cowboys-2026",
+    "archived_on": "2026-12-21"
+  },
+  {
+    "key": "intuit dome|12/20/2026|indiana pacers vs la clippers",
+    "venue": "Intuit Dome",
+    "day": "Sunday",
+    "date": "12/20/2026",
+    "time": "7:00 PM",
+    "name": "Indiana Pacers vs LA Clippers",
+    "link": "https://intuitdome.com/events/event-schedule/4278?type=games&utm_source=IDwebsite&utm_medium=eventdetail&utm_campaign=SGT_2627&utm_content=SGT2627_EST_261220",
+    "archived_on": "2026-12-21"
+  },
+  {
+    "key": "kia forum|12/20/2026|gracie abrams – the look at my life tour",
+    "venue": "Kia Forum",
+    "day": "Sunday",
+    "date": "12/20/2026",
+    "time": "7:00 PM",
+    "name": "GRACIE ABRAMS – The Look at My Life Tour",
+    "link": "https://thekiaforum.com/event/gracie-abrams-3/",
+    "archived_on": "2026-12-21"
+  },
+  {
+    "key": "crypto.com arena|12/20/2026|disney on ice presents jump in!",
+    "venue": "Crypto.com Arena",
+    "day": "Sunday",
+    "date": "12/20/2026",
+    "time": "11:00 AM",
+    "name": "Disney on Ice Presents Jump In!",
+    "link": "https://www.cryptoarena.com/events/detail/disneyonice26",
+    "archived_on": "2026-12-21"
+  },
+  {
+    "key": "la convention center|12/20/2026|copa toque futsal festival",
+    "venue": "LA Convention Center",
+    "day": "Sunday",
+    "date": "12/20/2026",
+    "time": "TBA",
+    "name": "Copa Toque Futsal Festival",
+    "link": "https://www.laconventioncenter.com/events/detail/copa-toque-festival-2026",
+    "archived_on": "2026-12-21"
+  },
+  {
+    "key": "la convention center|12/20/2026|collect-a-con los angeles",
+    "venue": "LA Convention Center",
+    "day": "Sunday",
+    "date": "12/20/2026",
+    "time": "TBA",
+    "name": "Collect-A-Con Los Angeles",
+    "link": "https://www.laconventioncenter.com/events/detail/collect-a-con-los-angeles-december-2026",
+    "archived_on": "2026-12-21"
   }
 ]
