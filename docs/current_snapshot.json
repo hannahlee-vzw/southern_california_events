@@ -126,15 +126,6 @@
     "link": "https://www.sofistadium.com/events/detail/cfb"
   },
   {
-    "key": "intuit dome|12/21/2026|denver nuggets vs la clippers",
-    "venue": "Intuit Dome",
-    "day": "Monday",
-    "date": "12/21/2026",
-    "time": "7:30 PM",
-    "name": "Denver Nuggets vs LA Clippers",
-    "link": "https://intuitdome.com/events/event-schedule/4279?type=games&utm_source=IDwebsite&utm_medium=eventdetail&utm_campaign=SGT_2627&utm_content=SGT2627_EST_261221"
-  },
-  {
     "key": "intuit dome|12/23/2026|golden state warriors vs la clippers",
     "venue": "Intuit Dome",
     "day": "Wednesday",
@@ -1285,15 +1276,6 @@
     "time": "TBD",
     "name": "System Of A Down: Live At The Rose Bowl",
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
-  },
-  {
-    "key": "crypto.com arena|12/21/2026|indiana pacers vs los angeles lakers",
-    "venue": "Crypto.com Arena",
-    "day": "Monday",
-    "date": "12/21/2026",
-    "time": "7:00 PM",
-    "name": "Indiana Pacers vs Los Angeles Lakers",
-    "link": "https://www.cryptoarena.com/events/detail/lakerspacers122126"
   },
   {
     "key": "crypto.com arena|12/23/2026|denver nuggets vs los angeles lakers",
