@@ -126,15 +126,6 @@
     "link": "https://www.sofistadium.com/events/detail/cfb"
   },
   {
-    "key": "intuit dome|12/23/2026|golden state warriors vs la clippers",
-    "venue": "Intuit Dome",
-    "day": "Wednesday",
-    "date": "12/23/2026",
-    "time": "7:30 PM",
-    "name": "Golden State Warriors vs LA Clippers",
-    "link": "https://intuitdome.com/events/event-schedule/4280?type=games&utm_source=IDwebsite&utm_medium=eventdetail&utm_campaign=SGT_2627&utm_content=SGT2627_EST_261223"
-  },
-  {
     "key": "intuit dome|12/26/2026|memphis grizzlies vs la clippers",
     "venue": "Intuit Dome",
     "day": "Saturday",
@@ -517,7 +508,7 @@
     "venue": "Intuit Dome",
     "day": "Sunday",
     "date": "03/14/2027",
-    "time": "5:00 PM",
+    "time": "3:00 PM",
     "name": "LA Orbit vs. LOVB Madison",
     "link": "https://www.intuitdome.com/events/event-schedule/4887?utm_source=eventschedule&utm_medium=IDwebsite&utm_campaign=IDevents27&utm_content=lovb_270314"
   },
@@ -1107,13 +1098,13 @@
     "link": "https://www.rosebowlstadium.com/events/details/487/holiday-tours"
   },
   {
-    "key": "rose bowl stadium|01/02/2027|holiday huddle",
+    "key": "rose bowl stadium|01/02/2027|holiday huddle family photo experience",
     "venue": "Rose Bowl Stadium",
     "day": "Saturday",
     "date": "01/02/2027",
     "time": "10:00 AM",
-    "name": "HOLIDAY HUDDLE",
-    "link": "https://www.rosebowlstadium.com/events/details/668/holiday-huddle"
+    "name": "HOLIDAY HUDDLE FAMILY PHOTO EXPERIENCE",
+    "link": "https://www.rosebowlstadium.com/events/details/668/holiday-huddle-family-photo-experience"
   },
   {
     "key": "rose bowl stadium|01/12/2027|rose bowl quarterbacks club",
@@ -1267,15 +1258,6 @@
     "time": "TBD",
     "name": "System Of A Down: Live At The Rose Bowl",
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
-  },
-  {
-    "key": "crypto.com arena|12/23/2026|denver nuggets vs los angeles lakers",
-    "venue": "Crypto.com Arena",
-    "day": "Wednesday",
-    "date": "12/23/2026",
-    "time": "7:00 PM",
-    "name": "Denver Nuggets vs Los Angeles Lakers",
-    "link": "https://www.cryptoarena.com/events/detail/lakersnuggets122326"
   },
   {
     "key": "crypto.com arena|12/25/2026|philadelphia 76ers vs los angeles lakers",

@@ -10048,5 +10048,25 @@
     "name": "PENTATONIX – Christmas in the City Tour",
     "link": "https://thekiaforum.com/event/pentatonix/",
     "archived_on": "2026-12-23"
+  },
+  {
+    "key": "intuit dome|12/23/2026|golden state warriors vs la clippers",
+    "venue": "Intuit Dome",
+    "day": "Wednesday",
+    "date": "12/23/2026",
+    "time": "7:30 PM",
+    "name": "Golden State Warriors vs LA Clippers",
+    "link": "https://intuitdome.com/events/event-schedule/4280?type=games&utm_source=IDwebsite&utm_medium=eventdetail&utm_campaign=SGT_2627&utm_content=SGT2627_EST_261223",
+    "archived_on": "2026-12-24"
+  },
+  {
+    "key": "crypto.com arena|12/23/2026|denver nuggets vs los angeles lakers",
+    "venue": "Crypto.com Arena",
+    "day": "Wednesday",
+    "date": "12/23/2026",
+    "time": "7:00 PM",
+    "name": "Denver Nuggets vs Los Angeles Lakers",
+    "link": "https://www.cryptoarena.com/events/detail/lakersnuggets122326",
+    "archived_on": "2026-12-24"
   }
 ]
