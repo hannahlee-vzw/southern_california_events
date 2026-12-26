@@ -1260,15 +1260,6 @@
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
   },
   {
-    "key": "crypto.com arena|12/25/2026|philadelphia 76ers vs los angeles lakers",
-    "venue": "Crypto.com Arena",
-    "day": "Friday",
-    "date": "12/25/2026",
-    "time": "2:00 PM",
-    "name": "Philadelphia 76ers vs Los Angeles Lakers",
-    "link": "https://www.cryptoarena.com/events/detail/lakers76ers122526"
-  },
-  {
     "key": "crypto.com arena|12/26/2026|utah mammoth vs los angeles kings",
     "venue": "Crypto.com Arena",
     "day": "Saturday",
@@ -1386,12 +1377,12 @@
     "link": "https://www.cryptoarena.com/events/detail/lakersmagic011427"
   },
   {
-    "key": "crypto.com arena|01/16/2027|calibash – omar courtz, jowell y randy, zion, alexis y fido, elena rose, aria vega, dei v, clarent, snow tha product, darrel, alex sensation",
+    "key": "crypto.com arena|01/16/2027|calibash – jowell y randy, zion, alexis y fido, elena rose, aria vega, dei v, clarent, snow tha product, darrel, alex sensation",
     "venue": "Crypto.com Arena",
     "day": "Saturday",
     "date": "01/16/2027",
     "time": "8:00 PM",
-    "name": "Calibash – Omar Courtz, Jowell y Randy, Zion, Alexis y Fido, Elena Rose, Aria Vega, Dei V, Clarent, Snow Tha Product, Darrel, Alex Sensation",
+    "name": "Calibash – Jowell y Randy, Zion, Alexis y Fido, Elena Rose, Aria Vega, Dei V, Clarent, Snow Tha Product, Darrel, Alex Sensation",
     "link": "https://www.cryptoarena.com/events/detail/calibash27"
   },
   {

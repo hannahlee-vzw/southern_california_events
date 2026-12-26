@@ -10068,5 +10068,15 @@
     "name": "Denver Nuggets vs Los Angeles Lakers",
     "link": "https://www.cryptoarena.com/events/detail/lakersnuggets122326",
     "archived_on": "2026-12-24"
+  },
+  {
+    "key": "crypto.com arena|12/25/2026|philadelphia 76ers vs los angeles lakers",
+    "venue": "Crypto.com Arena",
+    "day": "Friday",
+    "date": "12/25/2026",
+    "time": "2:00 PM",
+    "name": "Philadelphia 76ers vs Los Angeles Lakers",
+    "link": "https://www.cryptoarena.com/events/detail/lakers76ers122526",
+    "archived_on": "2026-12-26"
   }
 ]
