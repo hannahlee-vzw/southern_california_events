@@ -1,10 +1,10 @@
 [
   {
-    "key": "sofi stadium|TBA|chargers vs. chiefs – week 17",
+    "key": "sofi stadium|01/02/2027|chargers vs. chiefs – week 17",
     "venue": "SoFi Stadium",
-    "day": "TBA",
-    "date": "TBA",
-    "time": "TBA",
+    "day": "Saturday",
+    "date": "01/02/2027",
+    "time": "5:00 PM",
     "name": "Chargers vs. Chiefs – Week 17",
     "link": "https://www.sofistadium.com/events/detail/chargers-chiefs-2026"
   },
@@ -1222,15 +1222,6 @@
     "time": "TBD",
     "name": "System Of A Down: Live At The Rose Bowl",
     "link": "https://www.rosebowlstadium.com/events/details/690/system-of-a-down:-live-at-the-rose-bowl"
-  },
-  {
-    "key": "crypto.com arena|12/29/2026|houston rockets vs los angeles lakers",
-    "venue": "Crypto.com Arena",
-    "day": "Tuesday",
-    "date": "12/29/2026",
-    "time": "7:30 PM",
-    "name": "Houston Rockets vs Los Angeles Lakers",
-    "link": "https://www.cryptoarena.com/events/detail/lakersrockets122926"
   },
   {
     "key": "crypto.com arena|12/30/2026|toronto maple leafs vs los angeles kings",
