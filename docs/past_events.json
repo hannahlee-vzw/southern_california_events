@@ -10368,5 +10368,15 @@
     "name": "Houston Rockets vs Los Angeles Lakers",
     "link": "https://www.cryptoarena.com/events/detail/lakersrockets122926",
     "archived_on": "2026-12-30"
+  },
+  {
+    "key": "crypto.com arena|12/30/2026|toronto maple leafs vs los angeles kings",
+    "venue": "Crypto.com Arena",
+    "day": "Wednesday",
+    "date": "12/30/2026",
+    "time": "7:00 PM",
+    "name": "Toronto Maple Leafs vs Los Angeles Kings",
+    "link": "https://www.cryptoarena.com/events/detail/kingsleafs123026",
+    "archived_on": "2026-12-31"
   }
 ]
