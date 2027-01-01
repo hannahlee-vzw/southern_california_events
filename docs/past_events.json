@@ -10378,5 +10378,15 @@
     "name": "Toronto Maple Leafs vs Los Angeles Kings",
     "link": "https://www.cryptoarena.com/events/detail/kingsleafs123026",
     "archived_on": "2026-12-31"
+  },
+  {
+    "key": "long beach convention center|12/31/2026|disney on ice presents jump in!",
+    "venue": "Long Beach Convention Center",
+    "day": "Thursday",
+    "date": "12/31/2026",
+    "time": "TBA",
+    "name": "Disney On Ice presents Jump In!",
+    "link": "https://www.lbentertainmentcenter.com/events/disney-on-ice-8/",
+    "archived_on": "2027-01-01"
   }
 ]
